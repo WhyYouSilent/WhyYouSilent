@@ -3,12 +3,14 @@
 </p>
 <p align="center">
   <a href="https://t.me/silentnotfound"><img src="./ice-gemini-telegram.png" width="210" alt="Telegram, новости и обновления"></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://github.com/WhyYouSilent?tab=repositories"><img src="./ice-gemini-repositories.png" width="210" alt="Все репозитории"></a>
 </p>
 
-<p align="left">
-  <a href="https://github.com/WhyYouSilent/YouTube-Helper"><img src="./ice-gemini-yth.png" width="49%" alt="YouTube Helper — плеер и инструменты под рукой"></a>
-  <a href="https://github.com/WhyYouSilent/camlink"><img src="./ice-gemini-camlink.png" width="49%" alt="CamLink — камера телефона для Windows и OBS"></a>
+<p align="center">
+  <a href="https://github.com/WhyYouSilent/YouTube-Helper"><img src="./ice-gemini-yth.png" width="48%" alt="YouTube Helper — плеер и инструменты под рукой"></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/WhyYouSilent/camlink"><img src="./ice-gemini-camlink.png" width="48%" alt="CamLink — камера телефона для Windows и OBS"></a>
 </p>
 
 [Скачать](https://github.com/WhyYouSilent/YouTube-Helper/releases/latest) · [Релизы](https://github.com/WhyYouSilent/YouTube-Helper/releases) · [CamLink](https://github.com/WhyYouSilent/camlink)
