@@ -1,30 +1,22 @@
-# why?
+<p align="center">
+  <img src="./ice-gemini-header.png" width="100%" alt="why? — Просто делаю то, чего не хватало.">
+</p>
+<p align="center">
+  <a href="https://t.me/silentnotfound"><img src="./ice-gemini-telegram.png" width="210" alt="Telegram, новости и обновления"></a>
+  <a href="https://github.com/WhyYouSilent?tab=repositories"><img src="./ice-gemini-repositories.png" width="210" alt="Все репозитории"></a>
+</p>
 
-**Делаю софт, которым сам хочу пользоваться.**  
-Расширения для браузера и приложения для Windows.
+<p align="left">
+  <a href="https://github.com/WhyYouSilent/YouTube-Helper"><img src="./ice-gemini-yth.png" width="49%" alt="YouTube Helper — плеер и инструменты под рукой"></a>
+  <a href="https://github.com/WhyYouSilent/camlink"><img src="./ice-gemini-camlink.png" width="49%" alt="CamLink — камера телефона для Windows и OBS"></a>
+</p>
 
-[Telegram](https://t.me/silentnotfound) · [Все репозитории](https://github.com/WhyYouSilent?tab=repositories)
-
-## Проекты
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="./yth-cat.png" align="left" width="48" alt="YouTube Helper"><h3><a href="https://github.com/WhyYouSilent/YouTube-Helper">YouTube Helper ↗</a></h3>
-      Плеер и инструменты для YouTube.<br><br>
-      <a href="https://github.com/WhyYouSilent/YouTube-Helper/releases/latest">Скачать</a> · <a href="https://github.com/WhyYouSilent/YouTube-Helper/releases">Релизы</a>
-    </td>
-    <td width="50%" valign="top">
-      <img src="./camlink-mark.png" align="left" width="48" alt="CamLink"><h3><a href="https://github.com/WhyYouSilent/camlink">CamLink ↗</a></h3>
-      Камера телефона для Windows и OBS.<br><br>
-      <a href="https://github.com/WhyYouSilent/camlink">Подробнее</a>
-    </td>
-  </tr>
-</table>
+[Скачать](https://github.com/WhyYouSilent/YouTube-Helper/releases/latest) · [Релизы](https://github.com/WhyYouSilent/YouTube-Helper/releases) · [CamLink](https://github.com/WhyYouSilent/camlink)
 
 ---
 
-<a href="https://github.com/antonkomarev/github-profile-views-counter"><img src="./views-icon.png" height="28" alt=""><img src="https://komarev.com/ghpvc/?username=WhyYouSilent&amp;label=PROFILE+VIEWS&amp;color=376e9e&amp;style=for-the-badge" height="28" alt="Profile views"></a>
-&nbsp;
-<a href="https://github.com/WhyYouSilent?tab=followers"><img src="./followers-icon.png" height="28" alt=""><img src="https://img.shields.io/github/followers/WhyYouSilent?label=FOLLOWERS&amp;labelColor=555555&amp;color=376e9e&amp;style=for-the-badge" height="28" alt="GitHub followers"></a>
-
+<p align="center">
+  <a href="https://github.com/antonkomarev/github-profile-views-counter"><img src="./ice-gemini-eye.png" height="24" alt=""><img src="https://komarev.com/ghpvc/?username=WhyYouSilent&amp;label=Views&amp;color=263b4e&amp;style=flat-square" height="24" alt="Profile views"></a>
+  &nbsp;
+  <a href="https://github.com/WhyYouSilent?tab=followers"><img src="./ice-gemini-people.png" height="24" alt=""><img src="https://img.shields.io/github/followers/WhyYouSilent?label=Followers&amp;labelColor=555555&amp;color=263b4e&amp;style=flat-square" height="24" alt="Followers"></a>
+</p>
