@@ -10,7 +10,7 @@
 <p align="center">
   <a href="https://github.com/WhyYouSilent/YouTube-Helper"><img src="./ice-gemini-yth.png" width="48%" alt="YouTube Helper — плеер и инструменты под рукой"></a>
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/WhyYouSilent/camlink"><img src="./ice-gemini-camlink.png" width="48%" alt="CamLink — камера телефона для Windows и OBS"></a>
+  <a href="https://github.com/WhyYouSilent/camlink"><img src="./ice-gemini-camlink-screen.png" width="48%" alt="CamLink — камера и экран телефона для Windows"></a>
 </p>
 
 [Скачать](https://github.com/WhyYouSilent/YouTube-Helper/releases/latest) · [Релизы](https://github.com/WhyYouSilent/YouTube-Helper/releases) · [CamLink](https://github.com/WhyYouSilent/camlink)
