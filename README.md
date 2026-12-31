@@ -1,24 +1,29 @@
-<p align="center">
-  <img src="./ice-gemini-header.png" width="100%" alt="why? — Просто делаю то, чего не хватало.">
-</p>
-<p align="center">
-  <a href="https://t.me/silentnotfound"><img src="./ice-gemini-telegram.png" width="210" alt="Telegram, новости и обновления"></a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/WhyYouSilent?tab=repositories"><img src="./ice-gemini-repositories.png" width="210" alt="Все репозитории"></a>
-</p>
+# why?
 
-<p align="center">
-  <a href="https://github.com/WhyYouSilent/YouTube-Helper"><img src="./ice-gemini-yth.png" width="48%" alt="YouTube Helper — плеер и инструменты под рукой"></a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/WhyYouSilent/camlink"><img src="./ice-gemini-camlink-screen.png" width="48%" alt="CamLink — камера и экран телефона для Windows"></a>
-</p>
+`WhyYouSilent` · [@silentnotfound](https://t.me/silentnotfound)
 
-[Скачать](https://github.com/WhyYouSilent/YouTube-Helper/releases/latest) · [Релизы](https://github.com/WhyYouSilent/YouTube-Helper/releases) · [CamLink](https://github.com/WhyYouSilent/camlink)
+**Просто делаю то, чего не хватало.**
+
+Собираю приложения, которыми сам хотел бы пользоваться. Потихоньку допиливаю их и делюсь обновлениями в Telegram.
 
 ---
 
-<p align="center">
-  <a href="https://github.com/antonkomarev/github-profile-views-counter"><img src="./ice-gemini-eye.png" height="24" alt=""><img src="https://komarev.com/ghpvc/?username=WhyYouSilent&amp;label=Views&amp;color=263b4e&amp;style=flat-square" height="24" alt="Profile views"></a>
-  &nbsp;
-  <a href="https://github.com/WhyYouSilent?tab=followers"><img src="./ice-gemini-people.png" height="24" alt=""><img src="https://img.shields.io/github/followers/WhyYouSilent?label=Followers&amp;labelColor=555555&amp;color=263b4e&amp;style=flat-square" height="24" alt="Followers"></a>
-</p>
+## Проекты
+
+### <img src="./camlink-mark.png" width="28" height="28" align="middle" alt=""> [CamLink](https://github.com/WhyYouSilent/camlink)
+
+**Телефон вместо вебки.** Подключение камеры через браузер, виртуальная камера для Discord, отдельный источник для OBS и вывод экрана Android по USB.
+
+[Скачать CamLink](https://github.com/WhyYouSilent/camlink/releases/latest/download/CamLink-Setup.exe) · [Релизы](https://github.com/WhyYouSilent/camlink/releases)
+
+### <img src="./yth-cat.png" width="28" height="28" align="middle" alt=""> [YouTube Helper](https://github.com/WhyYouSilent/YouTube-Helper)
+
+**YouTube с дополнительными возможностями.** Инструменты плеера, настройки просмотра и локальная Studio для работы с видео и аудио.
+
+[Скачать YouTube Helper](https://github.com/WhyYouSilent/YouTube-Helper/releases/latest) · [Релизы](https://github.com/WhyYouSilent/YouTube-Helper/releases)
+
+---
+
+Нашёл баг или есть идея? Напиши в [Telegram](https://t.me/silentnotfound).
+
+[Все репозитории](https://github.com/WhyYouSilent?tab=repositories)
