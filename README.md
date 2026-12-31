@@ -8,30 +8,26 @@
 
 **Просто делаю то, чего не хватало.**
 
-Собираю приложения, которыми сам хотел бы пользоваться.
+[@silentnotfound](https://t.me/silentnotfound) · [Все репозитории](https://github.com/WhyYouSilent?tab=repositories)
 
-[Telegram / обновления](https://t.me/silentnotfound) · [Все репозитории](https://github.com/WhyYouSilent?tab=repositories)
+<p align="left">
+  <a href="https://github.com/antonkomarev/github-profile-views-counter"><img src="https://komarev.com/ghpvc/?username=WhyYouSilent&amp;label=Views&amp;color=263b4e&amp;style=flat-square" height="20" alt="Profile views"></a>
+  &nbsp;
+  <a href="https://github.com/WhyYouSilent?tab=followers"><img src="https://img.shields.io/github/followers/WhyYouSilent?label=Followers&amp;labelColor=555555&amp;color=263b4e&amp;style=flat-square" height="20" alt="GitHub followers"></a>
+</p>
 
 ## Проекты
 
-### <img src="./camlink-mark.png" width="36" height="36" align="middle" alt=""> [CamLink](https://github.com/WhyYouSilent/camlink)
+<p>
+  <a href="https://github.com/WhyYouSilent/camlink"><img src="./camlink-mark.png" width="56" height="56" align="left" alt="CamLink"></a>
+  <strong><a href="https://github.com/WhyYouSilent/camlink">CamLink</a></strong><br>
+  Телефон вместо вебки для Discord и OBS. Экран Android по USB.<br>
+  <strong><a href="https://github.com/WhyYouSilent/camlink/releases/latest/download/CamLink-Setup.exe">Скачать для Windows (.exe)</a></strong> · <a href="https://github.com/WhyYouSilent/camlink/releases">Релизы</a>
+</p>
 
-**Телефон вместо вебки.** Камера через браузер, Discord, OBS и экран Android по USB.
-
-[**Скачать CamLink**](https://github.com/WhyYouSilent/camlink/releases/latest/download/CamLink-Setup.exe) · [Релизы](https://github.com/WhyYouSilent/camlink/releases)
-
-### <img src="./yth-cat.png" width="36" height="36" align="middle" alt=""> [YouTube Helper](https://github.com/WhyYouSilent/YouTube-Helper)
-
-**YouTube с дополнительными возможностями.** Инструменты плеера, настройки просмотра и локальная Studio для видео и аудио.
-
-[**Скачать YouTube Helper**](https://github.com/WhyYouSilent/YouTube-Helper/releases/latest) · [Релизы](https://github.com/WhyYouSilent/YouTube-Helper/releases)
-
----
-
-<sub>Баги, идеи и хотелки — в <a href="https://t.me/silentnotfound">Telegram</a>.</sub>
-
-<p align="center">
-  <a href="https://github.com/antonkomarev/github-profile-views-counter"><img src="https://komarev.com/ghpvc/?username=WhyYouSilent&amp;label=Views&amp;color=263b4e&amp;style=flat-square" height="22" alt="Profile views"></a>
-  &nbsp;
-  <a href="https://github.com/WhyYouSilent?tab=followers"><img src="https://img.shields.io/github/followers/WhyYouSilent?label=Followers&amp;labelColor=555555&amp;color=263b4e&amp;style=flat-square" height="22" alt="GitHub followers"></a>
+<p>
+  <a href="https://github.com/WhyYouSilent/YouTube-Helper"><img src="./yth-cat.png" width="56" height="56" align="left" alt="YouTube Helper"></a>
+  <strong><a href="https://github.com/WhyYouSilent/YouTube-Helper">YouTube Helper</a></strong><br>
+  Расширение для YouTube: инструменты плеера и локальная Studio.<br>
+  <strong><a href="https://github.com/WhyYouSilent/YouTube-Helper/releases/latest">Последняя версия</a></strong> · <a href="https://github.com/WhyYouSilent/YouTube-Helper/releases">Релизы</a>
 </p>
