@@ -1,8 +1,8 @@
 <p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/quiet/quiet-dark-v3.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/quiet/quiet-light-v3.svg">
-  <img src="./assets/quiet/quiet-light-v3.svg" width="100%" alt="why? — silentnotfound, Quiet Signal">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/quiet/quiet-dark-v4.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/quiet/quiet-light-v4.svg">
+  <img src="./assets/quiet/quiet-light-v4.svg" width="100%" alt="why? — silentnotfound, Quiet Signal">
 </picture>
 </p>
 
@@ -29,3 +29,9 @@
 ---
 
 <sub>Баги, идеи и хотелки — в <a href="https://t.me/silentnotfound">Telegram</a>.</sub>
+
+<p align="center">
+  <a href="https://github.com/antonkomarev/github-profile-views-counter"><img src="https://komarev.com/ghpvc/?username=WhyYouSilent&amp;label=Views&amp;color=263b4e&amp;style=flat-square" height="22" alt="Profile views"></a>
+  &nbsp;
+  <a href="https://github.com/WhyYouSilent?tab=followers"><img src="https://img.shields.io/github/followers/WhyYouSilent?label=Followers&amp;labelColor=555555&amp;color=263b4e&amp;style=flat-square" height="22" alt="GitHub followers"></a>
+</p>
